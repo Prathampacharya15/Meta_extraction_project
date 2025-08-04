@@ -1,0 +1,26 @@
+# Core ML & Transformers
+torch==2.0.1
+transformers==4.33.2
+datasets==2.14.5
+evaluate==0.4.0
+
+# Preprocessing
+pandas==2.0.3
+numpy==1.25.2
+python-docx==0.8.11
+Pillow==10.0.0
+tqdm==4.66.1
+
+# OCR (Tesseract)
+pytesseract==0.3.10
+opencv-python==4.8.0.76
+
+# Visualization & Debugging
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# Optional: Flask API
+Flask==2.3.3
+
+# Optional: GPU support with CUDA (remove if CPU-only)
+# torchvision==0.15.2
